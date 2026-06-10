@@ -1,0 +1,16 @@
+Before tuning:
+- FRR average = 0.65
+- Detection Rate = 0.80
+
+Tuning action:
+- Lowered confidence threshold from 0.7 to 0.5
+- Reduced min_detection_confidence to 0.4
+
+After tuning:
+- FRR average = 0.42
+- Detection Rate = 0.88
+
+
+#####   ปรับข้อมูลอีกรอบ  #####
+
+เรื่องเวลา ระยะภาพ การใช้เครื่อง
